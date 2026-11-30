@@ -17,7 +17,7 @@ export default function Footer() {
                             <h2>Company</h2>
                             <ul>
                                 <li><a href="#product">Product</a></li>
-                                <li><a href="#blog">Blog</a></li>
+                                <li><a href="blog">Blog</a></li>
                                 <li><a href="#support">Support</a></li>
                             </ul>
                         </div>

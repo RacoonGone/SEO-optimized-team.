@@ -164,8 +164,7 @@
             row-gap: 8vw;
         }
 
-        .footer-brand,
-        .footer-newsletter {
+        .footer-brand, .footer-newsletter {
             grid-column: 1 / -1;
         }
 

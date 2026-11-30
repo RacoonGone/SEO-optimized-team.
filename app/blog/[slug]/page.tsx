@@ -25,7 +25,7 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
         <div className="wrap-container">
           <div className="content-container content-container-blog-post">
             <div className="center-container center-container-blog-post">
-              <div className="blog-post-heading blog-text-container">
+              <div className="blog-post-heading blog-text-container1">
                 <span className="blog-post-title">{post.title}</span>
                 <div className="blog-post-byline">
                   <img className="blog-post-author-image" src={post.avatar} alt="" />
@@ -38,15 +38,17 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
               <img className="blog-post-image" src={post.image} alt={post.title} />
 
               <div className="blog-post-content blog-text-container">
-                {post.content.map((paragraph, index) => (
-                  <span className="blog-post-paragraph" key={index}>{paragraph}</span>
-                ))}
+                <div className="blog-post-paragraphs">
+                  {post.content.map((paragraph, index) => (
+                    <span className="blog-post-paragraph" key={index}>{paragraph}</span>
+                  ))}
+                </div>
 
                 <div className="blog-post-author">
-                  <span className="blog-post-author-label">WRITTEN BY</span>
                   <div className="blog-post-author-info">
-                    <img src={post.avatar} alt="" />
-                    <div>
+                    <img className="blog-post-author-image2" src={post.avatar} alt="Author Profile" />
+                    <div className="blog-post-author-detail">
+                      <span className="blog-post-author-label">WRITTEN BY</span>
                       <span className="blog-post-author-name">{post.author}</span>
                       <span className="blog-post-author-bio">Team writer sharing ideas to help teams work better together.</span>
                     </div>
@@ -58,7 +60,7 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
                 <div className="blog-comments">
                   <span className="blog-comments-title">Join the conversation</span>
                   <div className="blog-comment-form">
-                    <img src="/author1.png" alt="" />
+                    <img className="blog-post-author-image3" src="/author1.png" alt="User Profile" />
                     <div className="blog-comment-input" role="textbox" aria-label="Write a comment" contentEditable suppressContentEditableWarning>
                       <span>Comment</span>
                     </div>
